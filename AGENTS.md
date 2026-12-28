@@ -10,11 +10,11 @@ This is the KS Agency design system. It's the master: when a project, a page or 
    - **In CSS:** the `--ks-` variables in `tokens.css`. Set type with a pair, `font: var(--ks-type-body)` and `letter-spacing: var(--ks-tracking-body)`.
    - **In code:** `colors.json` for colours, `tokens.json` for the rest. Each token's `usage` says where it goes and where it doesn't.
    - **Never type a colour value,** and never mix a new one. If none fits, stop and ask.
-4. Use the logo files as they are, on yellow or on ink only.
+4. Use the logo files as they are. The `-on-yellow` files are all ink, and they’re the ones for the website’s white header too. The `-on-ink` files go on ink. Nowhere else.
 
 ### The mistakes to check for
 
-- Yellow is a ground or a block. It isn't a line, a border or a dot.
+- Yellow is the ground of an ad, a post or a banner. On the website the ground is white, and yellow is a block behind something. It's never a line, a border or a dot.
 - No yellow text on white, and no `slate` text on yellow.
 - No cream, no paper tones, no red, no green, no gradients, no shadows.
 - One typeface, IBM Plex Sans, in 400, 500 and 700. No other weight is supplied.

@@ -12,7 +12,7 @@ You provide two names, and two or three words for each to say.
 | Name | `picture-label`, beside the tail | 0.42 of the type size |
 
 - **Do** put the first speaker on the left, and the answer lower down on the right.
-- **Do** use `ink` then `white` on yellow, and `white` then `yellow` on ink. A wrong answer on its own on ink is `white`.
+- **Do** use `ink` then `white` on yellow, `ink` then `yellow` on white, and `white` then `yellow` on ink. A wrong answer on its own on ink is `white`.
 - **Do** name systems by their job: Shop, Stock, Accounts, Booking, Website.
 - **Do** say “Example order” nearby if it’s made up.
 - **Don’t** round the corners, or add outlines, shadows, faces or a third speaker.

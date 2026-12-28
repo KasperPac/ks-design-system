@@ -2,17 +2,19 @@
 
 KS Agency gets systems talking to each other, so that’s what the pictures show. One system says something in a big flat block, and the other one answers.
 
-Yellow, ink and white do the rest. The look is bold because it does few things, at full size.
+Yellow, ink and white do the rest. The look is bold because it does few things, at full size. Ads and posts sit on yellow. The website sits on white, with yellow kept for what matters.
 
 ## The five rules
 
 1. **One idea to a picture.** One headline, one short exchange, one line under it. If it needs a second picture, make a second post.
-2. **Yellow is the ground.** Not a line, a dot or a border. If you can’t see yellow from across the room, it isn’t ours.
+2. **Yellow is a block, never a trim.** On ads, posts and banners it’s the ground, and if you can’t see it from across the room, it isn’t ours. On the website the ground is white, and yellow sits behind the few words that matter. It’s never a line, a dot or a border.
 3. **Let the systems talk.** When the picture is about two systems, use `Talk`: two speech blocks, two or three words in each. When it’s about a real thing, draw the thing or show the screen.
 4. **Right answers match, wrong ones don’t.** “12 candles.” “Got it. 12.” is right. “12 candles.” “21. Got it.” is wrong. Never use a tick, a cross, red or green for this.
 5. **Made-up things say so.** “Made-up order” or “Example order”, in `mist`, bottom right.
 
 ## Colour
+
+On ads, posts and banners:
 
 | Colour | How much | Job |
 | --- | --- | --- |
@@ -23,7 +25,7 @@ Yellow, ink and white do the rest. The look is bold because it does few things, 
 - Split yellow and ink with one hard, level edge. No gradients, no slants, no fades.
 - On an ad or post, put the split between 63% and 73% of the way down. On a number post it can sit at about half.
 - The band under the split carries the second thought and the logo.
-- On a longer web page, use `white` for reading. Bring yellow back for the open service and `ink` for the enquiry form.
+- **On the website,** `white` is the ground from the top down. `yellow` goes behind the highlighted words, the answering speech block and the open service. `ink` is the type, the buttons, the band under the top and the enquiry form.
 - Never set yellow type on white, or `slate` on yellow. Both are too weak to read.
 - No cream or paper tones, and no fourth colour. An error or a warning gets words and a yellow outline, not red.
 
@@ -45,7 +47,7 @@ One family, IBM Plex Sans, in three weights.
 
 - **The shape:** a flat block with square corners and one small right-angled tail. No round bubbles, outlines, shadows, faces or avatars. It’s a sign, not a chat app.
 - **The first speaker** comes in from the left edge. **The answer** comes in from the right, lower down.
-- **On yellow:** the first block is `ink` and the answer is `white`. **On ink:** the first block is `white` and the answer is `yellow`.
+- **On yellow:** the first block is `ink` and the answer is `white`. **On white,** at the top of the website: the first block is `ink` and the answer is `yellow`. **On ink:** the first block is `white` and the answer is `yellow`.
 - **Who’s speaking** goes beside the tail, never inside the block.
 - **What they say:** two or three words with a full stop, and a real number where there is one. Read both out loud. If it isn’t clear or isn’t dry, write it again.
 - Two speakers, one line each. A third line is a second picture.
@@ -99,7 +101,8 @@ Use `Post`. Four kinds, so a month doesn’t look like one post repeated.
 
 `WebPage` shows the parts together.
 
-- **The top:** full-width yellow, one `headline`, one `Highlight`, one button, one `Talk`. The ink band starts under it.
+- **The top:** full-width white, one `headline`, one `Highlight` in yellow, one ink button, one `Talk`. The ink band starts under it.
+- **The header:** white too, with a 1px `mist` line under it, so it stays apart from the page when it sticks to the top.
 - **One `Talk` to a page,** at the top. Further down, show the records themselves.
 - **Lead with connected systems.** It’s first in the list and open when the page loads. Websites come last, as the easy way in.
 - **Show a thing, then say it.** Two records that agree beat a paragraph about accuracy.
@@ -121,7 +124,7 @@ The K and the S are skipping under a rope. It’s a small nod, and nobody has to
 
 - The rope and the dot belong to the logo and stay in it. Don’t use them as a picture, a pattern, a divider or a pointer.
 - Use the files in Logos. Never redraw, stretch or retype the K and the S.
-- One colour on yellow. White with a yellow rope on ink. Never on white, on a photo or on any other colour.
+- All ink on yellow, and on white in the website’s header. White with a yellow rope on ink. Never on a photo or on any other colour.
 - Leave the height of the K clear on every side. Never smaller than 24px high.
 - The rope may turn once at the end of a video, as in `Skipper`. The letters never change.
 

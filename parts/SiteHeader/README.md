@@ -1,5 +1,5 @@
 # SiteHeader
 
-The logo, three links and one button, on the page’s own yellow.
+The logo, three links and one button, on white.
 
-No line under it and no background of its own. On a phone the links fold away and the button stays.
+A 1px `mist` line under it runs the full width, so wrap it in `ks-bar`. The logo is the all-ink one. On a phone the links fold away and the button stays.

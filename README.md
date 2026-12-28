@@ -15,7 +15,7 @@ The master copy of how KS Agency looks and sounds: the rules, colours, type, fon
 | [fonts.css](fonts.css), [fonts/](fonts) | IBM Plex Sans in Regular, Medium and Bold |
 | [parts.css](parts.css), [parts/](parts) | Web page parts, each with its rules and an example you can open |
 | [ks.css](ks.css) | The three stylesheets in one |
-| [logos/](logos) | The mark and the lockup, for yellow and for ink |
+| [logos/](logos) | The mark and the lockup: all ink for yellow and the white website header, white and yellow for ink |
 | [pictures/](pictures) | Finished ads, posts and a profile banner, as examples |
 
 ## Use it in a project
@@ -23,7 +23,7 @@ The master copy of how KS Agency looks and sounds: the rules, colours, type, fon
 Install one version. The number after the `#` is the version, and the project stays on it until you change that number.
 
 ```sh
-npm install "github:KasperPac/ks-design-system#v1.0.0"
+npm install "github:KasperPac/ks-design-system#v1.1.0"
 ```
 
 In CSS, or in a bundler that takes CSS imports:
