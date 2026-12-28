@@ -37,7 +37,7 @@ The owner decides what changes. Don't add a rule, a colour or a part because one
    - **Major** (2.0.0): something a project uses was renamed, removed or now means something else.
    - **Minor** (1.1.0): something was added, or a value changed.
    - **Patch** (1.0.1): a fix nobody has to act on.
-5. Commit, then tag it `v` and the version. Never move or reuse a tag, because projects are pinned to it.
+5. Commit, then tag it `v` and the version. Never move or reuse a tag, because projects are pinned to it. If you aren't allowed to push tags, give the owner the exact command, and pin projects to the commit until it's there.
 6. Bring the design system page in the owner's Claude account into step. `npm run page -- <folder>` writes its files. If you can't reach the page, say it still needs doing.
 
 This repo is public. Keep client names, prices, plans and private notes out of it.
