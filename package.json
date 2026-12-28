@@ -1,0 +1,15 @@
+{
+  "name": "ks-design-system",
+  "version": "1.0.0",
+  "description": "The KS Agency design system: rules, colours, type, fonts, logos and web page parts.",
+  "private": true,
+  "license": "SEE LICENSE IN README.md",
+  "repository": "github:KasperPac/ks-design-system",
+  "style": "ks.css",
+  "sideEffects": ["*.css"],
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs --check",
+    "page": "node scripts/page.mjs"
+  }
+}
